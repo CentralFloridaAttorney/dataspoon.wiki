@@ -1,7 +1,7 @@
 # My menu
 * [Home][Home]
-* [Technical Documentation][Techdocs]
 * [User Manual][Userdocs]
+* [Troubleshooting][Techdocs]
 
 [Home]: https://github.com/CentralFloridaAttorney/dataspoon
 [Techdocs]: https://github.com/CentralFloridaAttorney/dataspoon/wiki/Techdocs
